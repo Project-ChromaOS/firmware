@@ -1,0 +1,5 @@
+# Firmware Redistribution Notice
+
+Tooling scripts (`tools/`, `tests/`, `sets.yaml`) in this repository are licensed under the **MIT License**.
+
+Binary firmware files under `common/`, `wlan/`, `soc/`, and `board/` are proprietary / vendor-redistributable microcode and calibration blobs extracted from stock device partitions or upstream `linux-firmware`, included solely to enable hardware bring-up on unlocked target devices. All rights remain with their respective hardware vendors (Qualcomm, Xiaomi, Novatek, Foursemi, Nanosic, etc.).

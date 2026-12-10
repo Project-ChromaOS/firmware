@@ -1,0 +1,21 @@
+version: 1
+
+sets:
+  common/regulatory:
+    tier: common
+    description: Linux wireless regulatory database (regulatory.db / regulatory.db.p7s)
+
+  wlan/qcom-wcn7860:
+    tier: wireless
+    chipset: WCN7860
+    description: Qualcomm WCN7860 hw2.0 Wi-Fi 7 (ath12k) and QCA Bluetooth firmware
+
+  soc/qcom-sm8750:
+    tier: soc
+    soc: sm8750
+    description: Qualcomm SM8750 Adreno 830 GMU/SQE/AQE and Iris VPU35 microcode
+
+  board/xiaomi-piano:
+    tier: board
+    device: xiaomi-piano
+    description: Xiaomi Pad 8 Pro signed ADSP/CDSP/ZAP, Foursemi, Novatek TP, and Nanosic firmware
