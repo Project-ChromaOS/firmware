@@ -1,6 +1,6 @@
 # Project ChromaOS Shared Firmware Pool (`firmware`)
 
-Modular, deduplicated `/lib/firmware` repository for **Project ChromaOS** — organized by wireless chipset, SoC, and board calibration payloads (similar to `armbian/firmware`).
+Modular, deduplicated `/lib/firmware` repository for **Project ChromaOS** — organized by wireless chipset, SoC, and board calibration payloads.
 
 Instead of bundling duplicate Qualcomm/Wi-Fi/Bluetooth blobs inside every `device-<vendor>-<codename>` repository, each device declares `kernel.firmware_sets` in `device.yaml`:
 
