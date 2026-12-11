@@ -35,3 +35,7 @@ python3 tools/stage-firmware.py \
 ```
 
 See [`sets.yaml`](sets.yaml) for the declarative catalog.
+
+## Community
+
+- **QQ Group (交流群)**: `1092274657`
