@@ -1,6 +1,7 @@
 # Project ChromaOS Shared Firmware Pool (`firmware`)
 
 [![CI](https://github.com/Project-ChromaOS/firmware/actions/workflows/ci.yml/badge.svg)](https://github.com/Project-ChromaOS/firmware/actions/workflows/ci.yml)
+[![License: MITNC-1.0 (tooling)](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 ![Arch: ARM64](https://img.shields.io/badge/Arch-ARM64-informational)
 
 Modular, deduplicated `/lib/firmware` repository for **Project ChromaOS** — organized by wireless chipset, SoC, and board calibration payloads.
