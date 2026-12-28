@@ -6,7 +6,7 @@
 
 Modular, deduplicated `/lib/firmware` repository for **Project ChromaOS** — organized by wireless chipset, SoC, and board calibration payloads.
 
-Instead of bundling duplicate Qualcomm/Wi-Fi/Bluetooth blobs inside every `device-<vendor>-<codename>` repository, each device declares `kernel.firmware_sets` in `device.yaml`:
+Instead of bundling duplicate Qualcomm/Wi-Fi/Bluetooth blobs inside every `device_<vendor>` repository (`<codename>/`), each device declares `kernel.firmware_sets` in `device.yaml`:
 
 ```yaml
 kernel:
@@ -32,7 +32,7 @@ kernel:
 python3 tools/stage-firmware.py \
   --sets common/regulatory wlan/qcom-wcn7860 soc/qcom-sm8750 board/xiaomi-piano \
   --out /tmp/fw-stage \
-  --manifest ../device-xiaomi-piano/firmware/firmware.manifest
+  --manifest ../device_xiaomi/piano/firmware/firmware.manifest
 ```
 
 See [`sets.yaml`](sets.yaml) for the declarative catalog.
